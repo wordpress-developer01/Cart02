@@ -1,3 +1,23 @@
+## Mini Cart (React + Tailwind)
+
+Small e-commerce cart UI built with React.
+Features:
+- Product list rendering
+- Add to cart functionality
+- Cart item counter
+- Responsive layout (mobile-first)
+- Clean component architecture
+
+Tech stack:
+- React
+- Tailwind CSS
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
